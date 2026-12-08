@@ -36,6 +36,11 @@ spec:
       - name: user-key
       - name: bootstrap-key
       kaas:
+        regionalHelmReleases:
+        - name: mcc-cache
+          values:
+            nginx:
+              cacheSize: 50
         regional:
         - provider: baremetal
           helmReleases:
